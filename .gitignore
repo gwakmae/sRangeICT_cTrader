@@ -1,0 +1,30 @@
+# 운영체제
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# 통합 개발 환경/에디터
+.idea/
+*.iml
+.vscode/
+.settings/
+# 언어/프레임워크 (Python, C#)
+# Python 관련
+__pycache__/
+*.pyc
+venv/
+env/
+.pytest_cache/
+# 빌드/의존성
+dist/ # 사용자 지정 필수 제외 항목
+build/
+bin/
+obj/
+packages/
+*.egg-info/
+.coverage
+# 로그/임시 파일
+*.log
+temp/
+tmp/
+*.bak
